@@ -1,0 +1,105 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/css/bootstrap.min.css" rel="stylesheet"
+        integrity="sha384-sRIl4kxILFvY47J16cr9ZwB07vP4J8+LH7qKQnuqkuIAvNWLzeN8tE5YBujZqJLB" crossorigin="anonymous">
+    <title>Projeckt</title>
+    <style>
+        body {
+            background-color: white;
+
+        }
+
+        h1 {
+            text-align: center;
+            color: white;
+            background-color: rgb(35, 8, 78);
+            height: 50px;
+            padding: 5px;
+        }
+
+        h2 {
+            text-align: center;
+            color: white;
+            background-color: rgb(35, 8, 78);
+            height: 60px;
+            width: 100%;
+            padding: 5px;
+        }
+
+        p {
+            color: rgb(38, 8, 128);
+            font-size: 20px;
+            margin: 20px;
+        }
+
+        #work {
+            height: 100px;
+            width: 350px;
+            background-color: red;
+            color: white;
+            padding: 8px;
+            margin: 30px;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            border: 4px solid rgba(255, 255, 255, 0.538);
+        }
+    </style>
+</head>
+
+<body>
+    <h1>BMI kalkulyator</h1>
+    <h2 class="fixed-bottom">Desing BY GuNeSh &copy;</h2>
+    <p>Lorem ipsum dolor sit, amet consectetur adipisicing elit. Iste, tempora necessitatibus. Neque consequuntur et vel
+        rem iste assumendarum cupiditate autem praesentium ducimus rerum! Illo aperiam adipisci consequuntur repellat
+        optio eaque beatae commodi accusamus, quas.</p>
+
+    <div id="work"></div>
+    <script>
+        let netice = document.getElementById("work");
+        let height = prompt(" Siz  boyunuzu daxil edin:");
+        let weight = prompt(" Siz cekinizi daxil edin:");
+        let bmi = weight / (height * height);
+        if (bmi < 18) {
+            netice.innerHTML = "Siz, Ceki azligindan eziyyet cekirsiniz"
+        }
+        else if (bmi >= 18 && bmi <= 20) {
+            netice.innerHTML = "sizin cekiniz azdir amma saglamliqiniz ucun zererli deyil"
+        }
+        else if (bmi > 20 && bmi <=26){
+            netice.innerHTML = "Sizin cekiniz normaldir. Tebriklerrr!!!"
+        }
+        else if ( bmi > 26 && bmi <=28){
+            netice.innerHTML = "Sizin artiq  cekiniz var"
+        }
+        else if ( bmi > 28 && bmi <=30){
+            netice.innerHTML = "Siz, 1 ci dereceli ceki artigligindan eziyyet cekirsiniz"
+        }
+        else if ( bmi > 31 && bmi <=36){
+            netice.innerHTML = "Siz, 2 cu dereceli ceki artigligindan eziyyet cekirsiniz"
+        }
+        else if ( bmi > 36 && bmi <=41){
+            netice.innerHTML = "Siz, 3 cu dereceli ceki artigligindan eziyyet cekirsiniz"
+        }
+        else if ( bmi > 41){
+            netice.innerHTML = " Siz, 4 cu dereceli ceki artigligindan eziyyet cekirsiniz"
+        }
+        else {
+            netice.innerHTML = "Sizin basinizda problem  var "
+        }
+        
+
+
+
+
+    </script>
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/js/bootstrap.bundle.min.js"
+        integrity="sha384-FKyoEForCGlyvwx9Hj09JcYn3nv7wiPVlz7YYwJrWVcXK/BmnVDxM+D2scQbITxI"
+        crossorigin="anonymous"></script>
+</body>
+
+</html>
